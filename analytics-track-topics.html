@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Updated: December 16, 2026 -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics Track: Full Topic List | ICHI 2027</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo/PNG/2027-logo-IEEE ICHI-FINAL_Color.png" alt="IEEE ICHI 2027 Logo" />
+    </a>
+    <div id="top-nav"></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Analytics Track: Full Topic List</h1>
+    <p class="hero-subtitle">June 27–30, 2027 · Baltimore, MD, USA</p>
+  </div>
+</section>
+
+<main class="container cfp-content">
+  <p>Topics include, but are not limited to:</p>
+
+  <h2>Predictive Modeling and Clinical Decision Support</h2>
+  <ul>
+    <li>AI/ML-based decision support, risk prediction, and prognostic modeling</li>
+    <li>Disease profiling and personalized/precision treatment</li>
+    <li>Time-series, longitudinal, and survival modeling of EHR, claims, registry, and wearable/sensor data</li>
+    <li>Causal inference, treatment-effect estimation, and real-world evidence</li>
+  </ul>
+
+  <h2>Large Language Models, Generative AI and Agentic AI</h2>
+  <ul>
+    <li>Clinical and biomedical LLMs and foundation models: adaptation, retrieval augmentation, and reasoning</li>
+    <li>LLM agents and multi-agent systems for clinical and research workflows</li>
+    <li>Evaluating generative AI: benchmarks, LLM-as-judge, human evaluation, hallucination, and failure analysis</li>
+    <li>Strengths and limitations of AI models in extracting knowledge from complex health data</li>
+  </ul>
+
+  <h2>Natural Language Processing, Text Mining, and Information Retrieval</h2>
+  <ul>
+    <li>Clinical information extraction and clinical phenotyping from notes</li>
+    <li>Medical information retrieval, question answering, and summarization</li>
+    <li>Biomedical literature mining and evidence synthesis</li>
+    <li>Social media and patient-generated text analytics</li>
+  </ul>
+
+  <h2>Multimodal and Biomedical Data Analytics</h2>
+  <ul>
+    <li>Biomedical pattern recognition and biomarker discovery</li>
+    <li>Multimodal data fusion across imaging, omics, text, and structured data</li>
+    <li>Medical imaging analytics and vision–language models</li>
+    <li>Digital twins and personalized models</li>
+  </ul>
+
+  <h2>Safe, Trustworthy, and Responsible AI</h2>
+  <ul>
+    <li>Explainability, interpretability, and uncertainty quantification</li>
+    <li>Fairness, bias auditing, and health equity</li>
+    <li>Robustness, distribution shift, external validation, and safety</li>
+    <li>Privacy-preserving and federated learning</li>
+    <li>Statistics, data quality, and reproducibility of health data and models</li>
+  </ul>
+
+  <h2>Knowledge Discovery and Population Health Analytics</h2>
+  <ul>
+    <li>Knowledge graphs, ontologies, Semantic Web, and linked data</li>
+    <li>Data integration and interoperability for analytics</li>
+    <li>Medical recommender systems</li>
+    <li>Epidemiological modeling, surveillance, and intervention modeling</li>
+    <li>Visual analytics of medical data</li>
+  </ul>
+
+  <p><a href="call-for-papers.html">&larr; Back to Call for Papers</a></p>
+</main>
+
+<div id="footer"></div>
+<script>
+  fetch('nav.html', { cache: 'no-store' })
+    .then(res => res.text())
+    .then(html => { document.getElementById('top-nav').innerHTML = html; });
+  fetch('footer.html')
+    .then(res => res.text())
+    .then(html => { document.getElementById('footer').innerHTML = html; });
+</script>
+</body>
+</html>
